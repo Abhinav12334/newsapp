@@ -9,7 +9,7 @@ class ApiService {
     if (kDebugMode) {
       // For Android emulator
       if (Platform.isAndroid) {
-        return 'http://10.0.2.2:8000';
+        return 'http://10.212.247.218:8000';
       }
       // For iOS simulator
       else if (Platform.isIOS) {
